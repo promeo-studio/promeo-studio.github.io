@@ -93,6 +93,8 @@ h2 { font-size: clamp(1.8rem, 3.4vw, 3.05rem); line-height: 1.08; letter-spacing
 .npm-link { font-size: .86rem; color: var(--mint); font-weight: 650; margin-top: 14px; }
 .partner { padding-block: 31px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .partner h2 { font-size: 1.35rem; margin-bottom: 6px; }
+.community-badge { display: inline-block; width: 174px; max-width: 100%; margin-top: 20px; border-radius: 9px; }
+.community-badge img { height: auto; }
 .partner a, .footer a { color: var(--mint); font-size: .9rem; font-weight: 650; }
 .footer { display: flex; justify-content: space-between; align-items: center; min-height: 83px; border-top: 1px solid var(--line); }
 @media (max-width: 1020px) {
