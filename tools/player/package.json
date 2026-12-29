@@ -1,0 +1,17 @@
+{
+  "name": "promeo-web-player",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@prompthon/promeo-player": "0.1.7",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "fflate": "0.8.2",
+    "vite": "6.4.3"
+  }
+}
