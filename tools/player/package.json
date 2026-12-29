@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vite build"
+    "build": "vite build",
+    "tutorial": "node tutorial.mjs"
   },
   "dependencies": {
     "@prompthon/promeo-player": "0.1.7",
@@ -11,6 +12,8 @@
     "react-dom": "19.2.0"
   },
   "devDependencies": {
+    "@prompthon/promeo-contracts": "0.1.4",
+    "@prompthon/promeo-encoder": "0.1.1",
     "fflate": "0.8.2",
     "vite": "6.4.3"
   }

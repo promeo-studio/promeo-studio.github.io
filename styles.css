@@ -122,8 +122,16 @@ h2 { font-size: clamp(1.8rem, 3.4vw, 3.05rem); line-height: 1.08; letter-spacing
   .footer { flex-wrap: wrap; gap: 14px; padding-block: 18px; }
   .footer .wordmark { width: 100%; }
 }
-@media (max-width: 360px) {
-  nav { gap: 9px; font-size: .77rem; }
+@media (max-width: 520px) {
+  nav { gap: 11px; font-size: .81rem; }
+  nav a { display: inline-flex; align-items: center; min-height: 36px; }
   .repo-link { padding: 5px 0; border: none; }
-  .masthead .wordmark img { width: 96px; }
+}
+@media (max-width: 410px) {
+  .masthead .wordmark img { width: 31px; height: 31px; }
+  nav { gap: clamp(8px, 3vw, 13px); }
+}
+@media (max-width: 355px) {
+  .masthead { width: calc(100% - 24px); }
+  nav { gap: 9px; font-size: .76rem; }
 }
